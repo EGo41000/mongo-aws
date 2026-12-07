@@ -1,4 +1,4 @@
-FROM mongo:9
+FROM mongo:latest
 RUN apt-get update && apt-get install -y --no-install-recommends \
        curl unzip ca-certificates \
  && curl -sSL "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o /tmp/awscli.zip \
